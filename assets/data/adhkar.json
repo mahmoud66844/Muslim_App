@@ -1,0 +1,92 @@
+[
+  {
+    "id": "morning_1",
+    "text": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+    "translation": "We have reached the morning and at this very time all sovereignty belongs to Allah. All praise is for Allah. None has the right to be worshipped except Allah, alone, without any partner, to Him belongs all sovereignty and praise and He is over all things omnipotent.",
+    "category": "morning",
+    "recommendedCount": 1,
+    "time": "Morning",
+    "description": "Morning dhikr to be recited once in the morning"
+  },
+  {
+    "id": "morning_2",
+    "text": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+    "translation": "O Allah, by You we enter the morning and by You we enter the evening, by You we live and by You we die, and to You is the resurrection.",
+    "category": "morning",
+    "recommendedCount": 1,
+    "time": "Morning",
+    "description": "Morning dhikr to be recited once in the morning"
+  },
+  {
+    "id": "morning_3",
+    "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+    "translation": "Glory be to Allah and His is the praise.",
+    "category": "morning",
+    "recommendedCount": 100,
+    "time": "Morning",
+    "description": "Morning dhikr to be recited 100 times"
+  },
+  {
+    "id": "evening_1",
+    "text": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+    "translation": "We have reached the evening and at this very time all sovereignty belongs to Allah. All praise is for Allah. None has the right to be worshipped except Allah, alone, without any partner, to Him belongs all sovereignty and praise and He is over all things omnipotent.",
+    "category": "evening",
+    "recommendedCount": 1,
+    "time": "Evening",
+    "description": "Evening dhikr to be recited once in the evening"
+  },
+  {
+    "id": "evening_2",
+    "text": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ",
+    "translation": "O Allah, by You we enter the evening and by You we enter the morning, by You we live and by You we die, and to You is the return.",
+    "category": "evening",
+    "recommendedCount": 1,
+    "time": "Evening",
+    "description": "Evening dhikr to be recited once in the evening"
+  },
+  {
+    "id": "evening_3",
+    "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+    "translation": "Glory be to Allah and His is the praise.",
+    "category": "evening",
+    "recommendedCount": 100,
+    "time": "Evening",
+    "description": "Evening dhikr to be recited 100 times"
+  },
+  {
+    "id": "after_prayer_1",
+    "text": "أَسْتَغْفِرُ اللَّهَ",
+    "translation": "I seek forgiveness from Allah.",
+    "category": "after_prayer",
+    "recommendedCount": 3,
+    "time": "After Prayer",
+    "description": "To be recited 3 times after each prayer"
+  },
+  {
+    "id": "after_prayer_2",
+    "text": "اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ، تَبَارَكْتَ يَا ذَا الْجَلاَلِ وَالإِكْرَامِ",
+    "translation": "O Allah, You are As-Salam and from You is all peace, blessed are You, O Possessor of majesty and honor.",
+    "category": "after_prayer",
+    "recommendedCount": 1,
+    "time": "After Prayer",
+    "description": "To be recited once after each prayer"
+  },
+  {
+    "id": "before_sleep_1",
+    "text": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، فَإِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+    "translation": "In Your name my Lord, I lie down and in Your name I rise, so if You should take my soul then have mercy upon it, and if You should return my soul then protect it in the manner You do so with Your righteous servants.",
+    "category": "before_sleep",
+    "recommendedCount": 1,
+    "time": "Before Sleep",
+    "description": "To be recited once before sleeping"
+  },
+  {
+    "id": "before_sleep_2",
+    "text": "اللَّهُمَّ إِنِّي أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لاَ مَلْجَأَ وَلاَ مَنْجَا مِنْكَ إِلاَّ إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+    "translation": "O Allah, I submit myself to You, entrust my affairs to You, turn my face to You, and lay myself down relying on You, hoping in You and fearing You. There is no refuge and no place of safety from You except with You. I believe in Your Book which You have revealed and in Your Prophet whom You have sent.",
+    "category": "before_sleep",
+    "recommendedCount": 1,
+    "time": "Before Sleep",
+    "description": "To be recited once before sleeping"
+  }
+]
